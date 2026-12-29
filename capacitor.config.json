@@ -1,0 +1,8 @@
+{
+  "appId": "ir.veloraplan.app",
+  "appName": "ولورا",
+  "webDir": "www",
+  "server": { "androidScheme": "https", "hostname": "app.veloraplan.ir" },
+  "android": { "backgroundColor": "#140e28" },
+  "plugins": { "LocalNotifications": { "iconColor": "#7C5CFF" } }
+}
