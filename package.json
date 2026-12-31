@@ -1,6 +1,6 @@
 {
   "name": "velora-android",
-  "version": "2.62.0",
+  "version": "2.63.0",
   "private": true,
   "dependencies": {
     "@capacitor/android": "^7.0.0",
